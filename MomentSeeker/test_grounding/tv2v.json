@@ -1,0 +1,5526 @@
+[
+    {
+        "qry_text": "What happened to this window afterward?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_8/177.00_181.00.mp4",
+        "src_video_path": "./videos/tomjerry_8.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                181,
+                186
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this cartoon cat fall down in the end?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_8/211.00_214.00.mp4",
+        "src_video_path": "./videos/tomjerry_8.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                215,
+                235
+            ]
+        ]
+    },
+    {
+        "qry_text": "How did this cartoon mouse end up on the floor?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/10.00_15.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1,
+                10
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is different about this cat now compared to when it was making a phone call?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_11/241.00_247.00.mp4",
+        "src_video_path": "./videos/tomjerry_11.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                255,
+                259
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was the gate behind this fence opened?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_5/157.00_159.00.mp4",
+        "src_video_path": "./videos/tomjerry_5.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                163,
+                169
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does this cartoon mouse have a golf ball on its head?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_6/258.00_261.00.mp4",
+        "src_video_path": "./videos/tomjerry_6.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                249,
+                258
+            ]
+        ]
+    },
+    {
+        "qry_text": "What happened after the door opened?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_2/101.00_105.00.mp4",
+        "src_video_path": "./videos/tomjerry_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                120,
+                129
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did this little mouse do afterward?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_7/192.00_195.00.mp4",
+        "src_video_path": "./videos/tomjerry_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                195,
+                200
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is this cartoon cat facing the hole?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_1/228.00_231.00.mp4",
+        "src_video_path": "./videos/tomjerry_1.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                223,
+                228
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is this cartoon cat looking at with anticipation?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_3/77.00_82.00.mp4",
+        "src_video_path": "./videos/tomjerry_3.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                82.0,
+                88.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why did this cartoon cat fly?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_8/111.00_113.00.mp4",
+        "src_video_path": "./videos/tomjerry_8.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                105,
+                111
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is this cartoon cat running to the left?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_8/139.00_141.00.mp4",
+        "src_video_path": "./videos/tomjerry_8.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                135.0,
+                139.0
+            ],
+            [
+                141.0,
+                145.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is chasing this cartoon mouse?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_8/135.00_139.00.mp4",
+        "src_video_path": "./videos/tomjerry_8.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                140,
+                155
+            ]
+        ]
+    },
+    {
+        "qry_text": "How did a flowerpot end up on this cartoon mouse's head?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/16.00_20.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                10,
+                17
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the flowerpot on the cartoon mouse's head?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/16.00_20.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                10,
+                17
+            ]
+        ]
+    },
+    {
+        "qry_text": "An iron flew towards the right of this cartoon cat. Who threw it?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/61.00_65.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                46,
+                57
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is chasing this cartoon cat?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/125.00_128.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                108,
+                125
+            ],
+            [
+                129,
+                139
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this cartoon cat holding a stick? Did it hit the cartoon dog?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/175.00_179.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                164,
+                174
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is this cartoon cat holding this cartoon dog?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/206.00_211.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                200,
+                206
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which cartoon characters are in this house?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_8/249.00_251.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                247,
+                249
+            ],
+            [
+                259,
+                265
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why did it fall off the bed?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/0.00_3.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                18,
+                23
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where were the things on the table thrown?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/43.00_46.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                46,
+                71
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did the cartoon dog in the picture take out a set of teeth from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_9/102.00_106.00.mp4",
+        "src_video_path": "./videos/tomjerry_9.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                112,
+                122
+            ]
+        ]
+    },
+    {
+        "qry_text": "The mouse that came out of the hole did what?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_11/93.00_96.00.mp4",
+        "src_video_path": "./videos/tomjerry_11.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                110,
+                120
+            ]
+        ]
+    },
+    {
+        "qry_text": "What happened to the vase afterward?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_11/140.00_145.00.mp4",
+        "src_video_path": "./videos/tomjerry_11.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                145,
+                148
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is written in this letter?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_11/49.00_53.00.mp4",
+        "src_video_path": "./videos/tomjerry_11.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                60,
+                70
+            ]
+        ]
+    },
+    {
+        "qry_text": "What hit this small bed?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_11/189.00_192.00.mp4",
+        "src_video_path": "./videos/tomjerry_11.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                210,
+                215
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did they go after answering the phone?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_11/263.00_267.00.mp4",
+        "src_video_path": "./videos/tomjerry_11.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                286.0,
+                295.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "After the cartoon cat ran into the room and flew up, what did it step on?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_5/0.00_3.00.mp4",
+        "src_video_path": "./videos/tomjerry_5.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                13,
+                23
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did it get a hood from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_5/186.00_191.00.mp4",
+        "src_video_path": "./videos/tomjerry_5.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                195,
+                198
+            ]
+        ]
+    },
+    {
+        "qry_text": "What got stuck on the railing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_5/209.00_214.00.mp4",
+        "src_video_path": "./videos/tomjerry_5.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                216,
+                221
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the cartoon mouse using to disguise itself in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_5/235.00_239.00.mp4",
+        "src_video_path": "./videos/tomjerry_5.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                272,
+                276
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the cartoon mouse do to the cartoon cat's tail?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_6/0.00_3.00.mp4",
+        "src_video_path": "./videos/tomjerry_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                17,
+                22
+            ],
+            [
+                58,
+                65
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did it put in the bread?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_6/38.00_42.00.mp4",
+        "src_video_path": "./videos/tomjerry_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                47,
+                50
+            ]
+        ]
+    },
+    {
+        "qry_text": "What happened after the golf ball went into the hole?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_6/204.00_206.00.mp4",
+        "src_video_path": "./videos/tomjerry_6.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                200,
+                204
+            ],
+            [
+                217,
+                220
+            ],
+            [
+                224,
+                226
+            ]
+        ]
+    },
+    {
+        "qry_text": "What happened to his teeth afterward?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_6/289.00_293.00.mp4",
+        "src_video_path": "./videos/tomjerry_6.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                295,
+                300
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where does the cartoon cat sleep?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_2/0.00_2.00.mp4",
+        "src_video_path": "./videos/tomjerry_2.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                107,
+                115
+            ]
+        ]
+    },
+    {
+        "qry_text": "How did the cartoon cat get into the room after being locked out?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_2/128.00_134.00.mp4",
+        "src_video_path": "./videos/tomjerry_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                157,
+                171
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why did the cartoon mouse jump down?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_2/171.00_175.00.mp4",
+        "src_video_path": "./videos/tomjerry_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                175.0,
+                180.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What hit the cartoon cat four times in a row?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/tomjerry_7/0.00_1.00.mp4",
+        "src_video_path": "./videos/tomjerry_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                6,
+                10
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who did the cartoon jellyfish in the picture run towards while crying?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_9/190.00_193.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_9.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                193.0,
+                197.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Behind whom is the cartoonshrimp in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_9/195.00_197.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_9.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                197.0,
+                199.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is in front of this group of cartoon catfish in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_9/115.00_118.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_9.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                118.0,
+                125.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the cartoon ghost throw out in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_6/38.00_42.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                42,
+                46
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who threw the stone on the stone pillar in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_6/42.00_45.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_6.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                38.0,
+                42.0
+            ],
+            [
+                39,
+                42
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who knocked down the fallen cartoon lobster in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_6/118.00_121.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_6.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                115,
+                118
+            ],
+            [
+                121,
+                125
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is this cartoon turtle pulling?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_6/180.00_184.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_6.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                184.0,
+                187.0
+            ],
+            [
+                185,
+                187
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who rescued the cartoon seahorse from the mud on the right?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_6/183.00_186.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                178,
+                183
+            ]
+        ]
+    },
+    {
+        "qry_text": "What does this cartoon turtle use the seaweed for?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_6/380.00_382.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                382,
+                387
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the mouth of this cartoon turtle swollen?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_1/339.00_344.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_1.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                260,
+                270
+            ]
+        ]
+    },
+    {
+        "qry_text": "What happened to this cartoon turtle after it ate the seaweed?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_1/278.00_283.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_1.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                286,
+                292
+            ],
+            [
+                335,
+                342
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who gave the seaweed in the hand of this animated turtle?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_1/277.00_281.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_1.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                249,
+                275
+            ]
+        ]
+    },
+    {
+        "qry_text": "To whom did the animated carp give the seaweed in its hand?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_1/181.00_185.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_1.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                185,
+                215
+            ]
+        ]
+    },
+    {
+        "qry_text": "What happened after the animated carp gave seaweed to the animated turtle?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_1/182.00_187.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_1.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                274,
+                283
+            ]
+        ]
+    },
+    {
+        "qry_text": "Whose false teeth are those in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_4/5.00_8.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_4.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                8.0,
+                15.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is hidden inside this false tooth?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_4/5.00_8.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_4.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                3.0,
+                6.0
+            ],
+            [
+                12,
+                15
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is chasing this cartoon shark?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_4/27.00_29.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_4.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                15.0,
+                25.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the cartoon dragon do when the lava flowed into the sea?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_3/176.00_179.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_3.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                241,
+                270
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the cartoon dragon turn into after flying into the volcano?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_3/257.00_262.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_3.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                262,
+                315
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the cartoon shrimp in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_3/0.00_5.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_3.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                7,
+                15
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is this cartoon snake talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_3/18.00_23.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_3.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                0.0,
+                16.0
+            ],
+            [
+                1,
+                15
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is pressing on this cartoon carp?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_3/76.00_79.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_3.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                70.0,
+                76.0
+            ],
+            [
+                81,
+                85
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon dragon in the picture jump into the volcano?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_3/238.00_243.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_3.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                192,
+                224
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who entered through the door on the right in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_2/0.00_2.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_2.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1,
+                9
+            ],
+            [
+                2,
+                8
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the cartoon toad in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_2/18.00_23.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_2.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                5,
+                18
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the cartoon toad in the picture hanging upside down?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_2/111.00_115.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                115,
+                123
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who took away the glowing seashell in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_2/213.00_216.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                225,
+                235
+            ]
+        ]
+    },
+    {
+        "qry_text": "What came out of the door in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_2/337.00_339.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_2.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                339.0,
+                345.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is chasing this cartoon turtle?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_5/66.00_70.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_5.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                72.0,
+                85.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is in the mud at the bottom of the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/xiaoliyu_5/91.00_94.00.mp4",
+        "src_video_path": "./videos/xiaoliyu_5.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                95.0,
+                105.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the person doing in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_6/202.00_206.00.mp4",
+        "src_video_path": "./videos/haimian_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                206.0,
+                215.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why did the Cartoon Sponge turn into a sphere?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/175.00_179.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                179,
+                182
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why are the cartoon sponge and the cartoon shark sitting outside the door?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/201.00_203.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                195,
+                201
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who drove the cartoon sponge and the cartoon shark out?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/199.00_204.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                185,
+                198
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who talked to the cartoon octopus in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/264.00_269.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                271.0,
+                290.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the cartoon octopus in the picture covered with sauce?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/380.00_385.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                375,
+                380
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon sponge in the picture lose its hat?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/395.00_400.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                390,
+                395
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon octopus hold the cartoon sponge's hat?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/395.00_397.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                375,
+                380
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon octopus in the picture look so painful?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_7/404.00_407.00.mp4",
+        "src_video_path": "./videos/haimian_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                407,
+                410
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is cartoon crab in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_8/0.00_1.00.mp4",
+        "src_video_path": "./videos/haimian_8.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                4,
+                12
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the cartoon sponge in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_8/8.00_11.00.mp4",
+        "src_video_path": "./videos/haimian_8.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                0,
+                7
+            ],
+            [
+                13,
+                15
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are walking into the door in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_8/16.00_21.00.mp4",
+        "src_video_path": "./videos/haimian_8.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                21,
+                27
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where is the cartoon sponge in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_10/0.00_3.00.mp4",
+        "src_video_path": "./videos/haimian_10.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                3,
+                7
+            ]
+        ]
+    },
+    {
+        "qry_text": "Whose door is the cartoon starfish knocking on in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_10/10.00_12.00.mp4",
+        "src_video_path": "./videos/haimian_10.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                13.0,
+                25.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Whose door are the cartoon sponge and the cartoon starfish knocking on in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_10/157.00_162.00.mp4",
+        "src_video_path": "./videos/haimian_10.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                162,
+                170
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the cartoon sponge hanging upside down in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_10/336.00_340.00.mp4",
+        "src_video_path": "./videos/haimian_10.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                265,
+                300
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are coming out of the ice - cream shop in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_9/22.00_26.00.mp4",
+        "src_video_path": "./videos/haimian_9.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                26,
+                30
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the cartoon sponge in the picture walking to the left or to the right?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_9/47.00_49.00.mp4",
+        "src_video_path": "./videos/haimian_9.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                49.0,
+                50.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the cartoon sponge leading a jellyfish greeting in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_9/392.00_397.00.mp4",
+        "src_video_path": "./videos/haimian_9.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                398,
+                410
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the cartoon octopus at the window in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_9/415.00_419.00.mp4",
+        "src_video_path": "./videos/haimian_9.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                405,
+                415
+            ]
+        ]
+    },
+    {
+        "qry_text": "What does the cartoon flute in the picture transform from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_5/132.00_136.00.mp4",
+        "src_video_path": "./videos/haimian_5.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                90,
+                113
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is hidden in the seaweed in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_4/0.00_3.00.mp4",
+        "src_video_path": "./videos/haimian_4.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                3.0,
+                10.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the cartoon sponge in the picture step back and go home?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_4/292.00_296.00.mp4",
+        "src_video_path": "./videos/haimian_4.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                296,
+                305
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the cartoon sponge doing lying in bed?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_1/21.00_23.00.mp4",
+        "src_video_path": "./videos/haimian_1.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                25,
+                40
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon lobster in the picture look so scared?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_1/100.00_104.00.mp4",
+        "src_video_path": "./videos/haimian_1.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                104,
+                112
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the cartoon octopus in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_2/21.00_24.00.mp4",
+        "src_video_path": "./videos/haimian_2.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1,
+                20
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon sponge in the picture become swollen?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_2/63.00_68.00.mp4",
+        "src_video_path": "./videos/haimian_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                57,
+                63
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the cartoon octopus in the picture have sauce on its face?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_2/313.00_315.00.mp4",
+        "src_video_path": "./videos/haimian_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                305.0,
+                313.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the cartoon octopus in the picture give to the cartoon sponge?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_2/70.00_74.00.mp4",
+        "src_video_path": "./videos/haimian_2.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                80,
+                90
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who gave the mop in the cartoon sponge's hand in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/haimian_2/89.00_92.00.mp4",
+        "src_video_path": "./videos/haimian_2.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                75,
+                86
+            ],
+            [
+                76,
+                86
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the man and the woman in the picture embrace?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_77/170.00_175.00.mp4",
+        "src_video_path": "./videos/movie101_77.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                180,
+                198
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this man eat lamb?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_16/289.00_293.00.mp4",
+        "src_video_path": "./videos/movie101_16.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                305.0,
+                317.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is this man looking at?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_16/0.00_3.00.mp4",
+        "src_video_path": "./videos/movie101_16.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                3,
+                6
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the man in police uniform give to the old man in the red sweater next to him?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_16/563.00_567.00.mp4",
+        "src_video_path": "./videos/movie101_16.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                612,
+                640
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is this overweight man with a stick about to hit?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_16/411.00_415.00.mp4",
+        "src_video_path": "./videos/movie101_16.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                418.0,
+                430.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who gave the man the green plastic bag he is holding?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_16/708.00_711.00.mp4",
+        "src_video_path": "./videos/movie101_16.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                690.0,
+                708.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What room is on the left of the room where this policeman is",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/42.00_47.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                47,
+                52
+            ]
+        ]
+    },
+    {
+        "qry_text": "What room is on the right of the room where this policeman is",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/42.00_47.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                47,
+                52
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who caused the bomb scene in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/67.00_71.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                61,
+                67
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the man in the picture shouting to take cover urgently?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_80/177.00_179.00.mp4",
+        "src_video_path": "./videos/movie101_80.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                170.0,
+                177.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the man in the picture do next?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/68.00_70.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                70,
+                89
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was the man being pointed at by a gun shot?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/332.00_336.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                336.0,
+                340.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who did the dog give the plastic bag to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_16/702.00_704.00.mp4",
+        "src_video_path": "./videos/movie101_16.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                706,
+                711
+            ]
+        ]
+    },
+    {
+        "qry_text": "How did this man go to the hospital\uff1f",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/385.00_387.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                391,
+                410
+            ]
+        ]
+    },
+    {
+        "qry_text": "How did the injured man get to the hospital?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/413.00_415.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                390,
+                400
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are standing in the hospital room?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/431.00_435.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                429,
+                431
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are these two men still alive?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_54/311.00_314.00.mp4",
+        "src_video_path": "./videos/movie101_54.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                316,
+                325
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the man on the right give the cigarette on the table to the man on the left?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/0.00_1.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                1,
+                3
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the child with chopsticks eating a baozi or rice?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/44.00_48.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                48,
+                54
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the man get into the car?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/81.00_86.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                86,
+                107
+            ]
+        ]
+    },
+    {
+        "qry_text": "Besides the driver, was there another person in the car the child entered?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/80.00_83.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                83,
+                95
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people is this man facing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/115.00_118.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                119,
+                130
+            ],
+            [
+                155,
+                165
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are these two facing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/120.00_124.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                105,
+                120
+            ],
+            [
+                131,
+                145
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person next to this man a woman or a man?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/249.00_252.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                235,
+                242
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the clothing the man in the picture is wearing under his coat?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/177.00_180.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                140,
+                148
+            ],
+            [
+                158,
+                164
+            ],
+            [
+                228,
+                235
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who rushed forward, trying to hit the man in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/229.00_231.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                198,
+                220
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the car driven by the man in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/235.00_241.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                252,
+                258
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the man in the picture give to the man opposite?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_60/350.00_353.00.mp4",
+        "src_video_path": "./videos/movie101_60.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                356,
+                362
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are there in the car behind the man in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/5.00_8.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                0,
+                5
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was it a man or a woman who hit the person in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/101.00_104.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                93,
+                100
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who took the person in the picture away later?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/462.00_465.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                466,
+                480
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the man talking to the hat-wearing man in the picture the one holding the gun or the one being pointed at by the gun?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/633.00_639.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                546,
+                620
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was the person being pointed at by the gun in the picture shot dead by the one holding the gun in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/588.00_594.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                621,
+                650
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the man holding the gun in the picture fire a shot in the end?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_10/588.00_594.00.mp4",
+        "src_video_path": "./videos/movie101_10.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                621,
+                650
+            ]
+        ]
+    },
+    {
+        "qry_text": "What performance are the audience in the auditorium watching?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_101/0.00_3.00.mp4",
+        "src_video_path": "./videos/movie101_101.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                20,
+                40
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did the explosion in the picture take place?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_101/58.00_62.00.mp4",
+        "src_video_path": "./videos/movie101_101.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                20,
+                58
+            ],
+            [
+                62.0,
+                65.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What are the people in the picture chasing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_101/88.00_93.00.mp4",
+        "src_video_path": "./videos/movie101_101.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                92,
+                110
+            ],
+            [
+                93,
+                110
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the black SUV in the picture stop?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_101/84.00_88.00.mp4",
+        "src_video_path": "./videos/movie101_101.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                92,
+                110
+            ],
+            [
+                93,
+                110
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are there in the car in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_101/204.00_208.00.mp4",
+        "src_video_path": "./videos/movie101_101.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                208.0,
+                230.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How does the woman in the white coat leave after eating?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_103/91.00_94.00.mp4",
+        "src_video_path": "./videos/movie101_103.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                97,
+                154
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the man need to close the bedroom window?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_103/174.00_179.00.mp4",
+        "src_video_path": "./videos/movie101_103.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                155,
+                158
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who does the woman in the picture want to send a message to with her mobile phone?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_103/248.00_253.00.mp4",
+        "src_video_path": "./videos/movie101_103.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                257.0,
+                266.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the woman in the picture looking at?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_76/157.00_161.00.mp4",
+        "src_video_path": "./videos/movie101_76.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                162.0,
+                168.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What kind of vehicle are the people in the picture on?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_76/246.00_251.00.mp4",
+        "src_video_path": "./videos/movie101_76.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                200.0,
+                230.0
+            ],
+            [
+                255.0,
+                260.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the two people in the picture see outside the window?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_76/269.00_273.00.mp4",
+        "src_video_path": "./videos/movie101_76.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                273,
+                280
+            ],
+            [
+                284,
+                290
+            ]
+        ]
+    },
+    {
+        "qry_text": "Does the scene where several people are having a barbecue together take place during the day or at night?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_6/32.00_36.00.mp4",
+        "src_video_path": "./videos/movie101_6.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                127.0,
+                134.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the man in the picture talking to?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_6/170.00_176.00.mp4",
+        "src_video_path": "./videos/movie101_6.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                180.0,
+                203.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the woman in the picture having a conversation with?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_6/179.00_184.00.mp4",
+        "src_video_path": "./videos/movie101_6.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                188,
+                265
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has the lady in the picture ever worn red clothes?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_6/375.00_377.00.mp4",
+        "src_video_path": "./videos/movie101_6.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                188,
+                230
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has the woman in the picture ever worn black clothes?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_6/208.00_210.00.mp4",
+        "src_video_path": "./videos/movie101_6.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                317.0,
+                430.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is the man in the picture talking to on the phone?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_6/648.00_653.00.mp4",
+        "src_video_path": "./videos/movie101_6.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                578,
+                635
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person patting the girl's head in the picture a boy or a girl?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_64/326.00_330.00.mp4",
+        "src_video_path": "./videos/movie101_64.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                275.0,
+                326.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why does the girl on the right - middle of the picture lean her head against the wall?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_64/592.00_596.00.mp4",
+        "src_video_path": "./videos/movie101_64.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                578.0,
+                592.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the girl in the picture going to photograph with the camera in her hand?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_64/210.00_214.00.mp4",
+        "src_video_path": "./videos/movie101_64.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                214.0,
+                225.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the boy in the picture talking to a boy or a girl?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_64/280.00_284.00.mp4",
+        "src_video_path": "./videos/movie101_64.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                284,
+                330
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which of the two men in the picture fell down last?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_67/14.00_18.00.mp4",
+        "src_video_path": "./videos/movie101_67.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                19,
+                45
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the clothing the woman in the picture is wearing under her white coat?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_67/103.00_107.00.mp4",
+        "src_video_path": "./videos/movie101_67.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                115.0,
+                150.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How did the two people in the picture fall into the water?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_67/466.00_470.00.mp4",
+        "src_video_path": "./videos/movie101_67.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                458.0,
+                464.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "In the picture, did the person in white clothes win or the one in black clothes?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_5/41.00_46.00.mp4",
+        "src_video_path": "./videos/movie101_5.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                46.0,
+                50.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many times did the man holding a bamboo stick hit the man in white in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_5/133.00_135.00.mp4",
+        "src_video_path": "./videos/movie101_5.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                135.0,
+                186.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What kind of pen is the man in the picture holding?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_5/227.00_232.00.mp4",
+        "src_video_path": "./videos/movie101_5.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                234.0,
+                257.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What shape is the building in the imge?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_23/55.00_58.00.mp4",
+        "src_video_path": "./videos/movie101_23.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                58,
+                62
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the man in the picture take out after opening the refrigerator?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_23/406.00_410.00.mp4",
+        "src_video_path": "./videos/movie101_23.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                410.0,
+                420.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are there opposite the man sitting on the sofa?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_23/181.00_186.00.mp4",
+        "src_video_path": "./videos/movie101_23.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                187,
+                190
+            ],
+            [
+                199,
+                218
+            ]
+        ]
+    },
+    {
+        "qry_text": "Among the people standing opposite the man in the picture, what kind of clothes is the person in the middle wearing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_23/138.00_142.00.mp4",
+        "src_video_path": "./videos/movie101_23.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                142.0,
+                154.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Among those people standing opposite the man in the picture, what is the person on the left wearing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_23/138.00_144.00.mp4",
+        "src_video_path": "./videos/movie101_23.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                145,
+                155
+            ]
+        ]
+    },
+    {
+        "qry_text": "Among the people standing opposite the man in the picture, what is the person on the right wearing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_23/140.00_143.00.mp4",
+        "src_video_path": "./videos/movie101_23.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                143,
+                151
+            ],
+            [
+                144,
+                150
+            ]
+        ]
+    },
+    {
+        "qry_text": "Were the people who fell into the water in the picture rescued?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_33/134.00_137.00.mp4",
+        "src_video_path": "./videos/movie101_33.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                145,
+                170
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who caught the person who fell in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_72/250.00_254.00.mp4",
+        "src_video_path": "./videos/movie101_72.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                254.0,
+                266.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the woman in the picture on the ground or on the water?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_72/85.00_88.00.mp4",
+        "src_video_path": "./videos/movie101_72.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                72.0,
+                80.0
+            ],
+            [
+                88.0,
+                94.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the woman in the picture running?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_72/118.00_123.00.mp4",
+        "src_video_path": "./videos/movie101_72.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                110.0,
+                118.0
+            ],
+            [
+                123.0,
+                125.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the woman in the picture looking at?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_17/0.00_5.00.mp4",
+        "src_video_path": "./videos/movie101_17.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                9.0,
+                22.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is this person lying on the ground in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_66/20.00_24.00.mp4",
+        "src_video_path": "./videos/movie101_66.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2,
+                20
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is under the bamboo lid on the table?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_66/64.00_67.00.mp4",
+        "src_video_path": "./videos/movie101_66.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                67.0,
+                72.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the person in the picture looking backwards?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_68/21.00_26.00.mp4",
+        "src_video_path": "./videos/movie101_68.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                26,
+                50
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the man in the picture singing loudly?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_68/170.00_174.00.mp4",
+        "src_video_path": "./videos/movie101_68.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                174.0,
+                190.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the woman in the picture safely pass the traffic lights?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_68/288.00_292.00.mp4",
+        "src_video_path": "./videos/movie101_68.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                292.0,
+                310.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was the car in the picture hit by the large white truck in front?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_7/165.00_169.00.mp4",
+        "src_video_path": "./videos/movie101_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                169.0,
+                173.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the vehicle at the edge of the bridge fall down?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_7/212.00_216.00.mp4",
+        "src_video_path": "./videos/movie101_7.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                216.0,
+                240.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Who is walking towards the man in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_81/99.00_101.00.mp4",
+        "src_video_path": "./videos/movie101_81.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                95.0,
+                99.0
+            ],
+            [
+                101.0,
+                107.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the girl in the picture bend down and take out?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_81/197.00_201.00.mp4",
+        "src_video_path": "./videos/movie101_81.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                203.0,
+                211.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many cars are there on the grassland in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_31/323.00_326.00.mp4",
+        "src_video_path": "./videos/movie101_31.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                326.0,
+                330.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the man in a suit in the picture talk to the woman in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_0/321.00_324.00.mp4",
+        "src_video_path": "./videos/movie101_0.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                330,
+                360
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the woman on the right in the picture talk to the man in a suit?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_0/321.00_324.00.mp4",
+        "src_video_path": "./videos/movie101_0.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                330,
+                360
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the man in a suit holding in his hand in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_0/310.00_314.00.mp4",
+        "src_video_path": "./videos/movie101_0.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                314,
+                325
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the lady in the picture drink the red wine?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_0/348.00_352.00.mp4",
+        "src_video_path": "./videos/movie101_0.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                320,
+                330
+            ],
+            [
+                340,
+                345
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is there anyone else in the car behind the man in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_0/579.00_583.00.mp4",
+        "src_video_path": "./videos/movie101_0.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                587,
+                602
+            ]
+        ]
+    },
+    {
+        "qry_text": "Why is the man in the picture lying on the ground?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_0/660.00_664.00.mp4",
+        "src_video_path": "./videos/movie101_0.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                644.0,
+                660.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the two people in the picture want from the owner of the red car?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_32/95.00_99.00.mp4",
+        "src_video_path": "./videos/movie101_32.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                150.0,
+                161.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color car's owner were they trying to borrow tools from in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_32/227.00_231.00.mp4",
+        "src_video_path": "./videos/movie101_32.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                177.0,
+                210.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person sitting opposite the man in the picture wearing glasses?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_73/53.00_56.00.mp4",
+        "src_video_path": "./videos/movie101_73.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                43,
+                51
+            ]
+        ]
+    },
+    {
+        "qry_text": "Does the person sitting opposite the man in this picture wear glasses?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_73/23.00_25.00.mp4",
+        "src_video_path": "./videos/movie101_73.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                19,
+                23
+            ],
+            [
+                27,
+                40
+            ],
+            [
+                28,
+                40
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person sitting opposite the woman in the picture wearing glasses?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_73/145.00_149.00.mp4",
+        "src_video_path": "./videos/movie101_73.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                90,
+                100
+            ],
+            [
+                150,
+                160
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person sitting across from the lady in the picture wearing glasses?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_73/25.00_27.00.mp4",
+        "src_video_path": "./videos/movie101_73.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                27,
+                40
+            ],
+            [
+                28,
+                40
+            ],
+            [
+                57,
+                69
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the person on the left or the one on the right die among the two people shaking hands in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_102/482.00_484.00.mp4",
+        "src_video_path": "./videos/movie101_102.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                485.0,
+                493.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which of the two people shaking hands in the picture got shot?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_102/480.00_484.00.mp4",
+        "src_video_path": "./videos/movie101_102.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                485.0,
+                493.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the man in the picture talking to another man or a woman?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_26/560.00_562.00.mp4",
+        "src_video_path": "./videos/movie101_26.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                530,
+                557
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the woman in the picture talking to a man or a woman?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_26/493.00_498.00.mp4",
+        "src_video_path": "./videos/movie101_26.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                500.0,
+                620.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the person opposite the one in orange clothes in the picture doing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_26/93.00_95.00.mp4",
+        "src_video_path": "./videos/movie101_26.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                95.0,
+                116.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the person in orange in the picture hug the old person or the child first?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/movie101_26/39.00_42.00.mp4",
+        "src_video_path": "./videos/movie101_26.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                42.0,
+                51.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What's color of the dog that once appeared on this road",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_35/131.00_133.00.mp4",
+        "src_video_path": "./videos/ego_35.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                144.0,
+                167.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I put the washed white cup",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_51/132.00_136.00.mp4",
+        "src_video_path": "./videos/ego_51.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                138,
+                145
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where have I put the plastic box in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_73/288.00_291.00.mp4",
+        "src_video_path": "./videos/ego_73.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                291,
+                294
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the clothes the man in the room is wearing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_52/202.00_205.00.mp4",
+        "src_video_path": "./videos/ego_52.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                61.0,
+                80.0
+            ],
+            [
+                155.0,
+                165.0
+            ],
+            [
+                265.0,
+                280.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is it a fountain or a pond that I passed by up ahead on this road?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_36/961.00_965.00.mp4",
+        "src_video_path": "./videos/ego_36.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                965.0,
+                1010.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Does the person who showed me around in the picture appear in the video?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_52/248.00_252.00.mp4",
+        "src_video_path": "./videos/ego_22.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                20.0,
+                35.0
+            ],
+            [
+                165.0,
+                175.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many tea cups I have washed",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_50/219.00_224.00.mp4",
+        "src_video_path": "./videos/ego_50.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1,
+                173
+            ]
+        ]
+    },
+    {
+        "qry_text": "What else is there on the table besides magazines?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_22/99.00_102.00.mp4",
+        "src_video_path": "./videos/ego_22.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                95.0,
+                99.0
+            ],
+            [
+                102.0,
+                108.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I open the washing machine.",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_48/37.00_43.00.mp4",
+        "src_video_path": "./videos/ego_48.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                44.0,
+                57.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I get this white dress/garment and give it to her?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_22/383.00_386.00.mp4",
+        "src_video_path": "./videos/ego_22.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                375.0,
+                380.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What's that in my left hand",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_48/426.00_432.00.mp4",
+        "src_video_path": "./videos/ego_20.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                395,
+                406
+            ],
+            [
+                440,
+                480
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person who showed me around in the picture the same one who showed me around the house in the video?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_52/109.00_113.00.mp4",
+        "src_video_path": "./videos/ego_66.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                154.0,
+                232.0
+            ],
+            [
+                248.0,
+                280.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I take the ketchup on the top of the shelf?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_5/186.00_191.00.mp4",
+        "src_video_path": "./videos/ego_5.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                196,
+                205
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I get the ketchup?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_5/186.00_191.00.mp4",
+        "src_video_path": "./videos/ego_5.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                196,
+                205
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I use any oranges?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_71/768.00_773.00.mp4",
+        "src_video_path": "./videos/ego_71.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                1,
+                274
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this man collect money from me?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_4/222.00_227.00.mp4",
+        "src_video_path": "./videos/ego_4.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                230.0,
+                258.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I put the green remote control?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_30/234.00_239.00.mp4",
+        "src_video_path": "./videos/ego_30.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                323.0,
+                354.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I turn left or right at the intersection ahead?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_36/0.00_2.00.mp4",
+        "src_video_path": "./videos/ego_36.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                6.0,
+                12.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I place this bowl of soup?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_71/685.00_687.00.mp4",
+        "src_video_path": "./videos/ego_71.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                687.0,
+                695.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "At the intersection ahead, should I go straight, turn left, or turn right?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_36/100.00_103.00.mp4",
+        "src_video_path": "./videos/ego_36.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                104,
+                115
+            ]
+        ]
+    },
+    {
+        "qry_text": "Am I opening or closing the refrigerator?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_72/100.00_104.00.mp4",
+        "src_video_path": "./videos/ego_72.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                90,
+                100
+            ]
+        ]
+    },
+    {
+        "qry_text": "After this woman stands up, does she walk left or right?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_21/49.00_53.00.mp4",
+        "src_video_path": "./videos/ego_21.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                53,
+                65
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was it this woman or I who knocked over the blocks on the table?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_21/63.00_67.00.mp4",
+        "src_video_path": "./videos/ego_21.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                33.0,
+                56.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I place the bowl in my hand?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_71/310.00_312.00.mp4",
+        "src_video_path": "./videos/ego_71.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                312.0,
+                315.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Am I using a hammer or an electric drill to insert the nail in the wood in my right hand?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_20/0.00_5.00.mp4",
+        "src_video_path": "./videos/ego_20.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                5,
+                12
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I place the knife I was holding?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_51/115.00_117.00.mp4",
+        "src_video_path": "./videos/ego_51.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                118,
+                120
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the dog in the photo turn left or right at the intersection ahead?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_36/696.00_698.00.mp4",
+        "src_video_path": "./videos/ego_36.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                730.0,
+                755.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I place my hammer?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_20/5.00_8.00.mp4",
+        "src_video_path": "./videos/ego_20.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                11,
+                39
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the sponge I\u2019m using to wash this plate?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_50/0.00_4.00.mp4",
+        "src_video_path": "./videos/ego_50.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                9,
+                90
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I place the blue hat I am wearing right now?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_3/3.00_7.00.mp4",
+        "src_video_path": "./videos/ego_3.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                7,
+                18
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color clothes did the woman in the white outfit take from the hanger?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_69/452.00_455.00.mp4",
+        "src_video_path": "./videos/ego_69.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                460.0,
+                478.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I take out of the fridge?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_81/10.00_14.00.mp4",
+        "src_video_path": "./videos/ego_81.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                15.0,
+                85.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I put the white clothes I am wearing right now?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_3/3.00_9.00.mp4",
+        "src_video_path": "./videos/ego_3.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                15,
+                50
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color shoes is the woman wearing in the photo?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_3/52.00_57.00.mp4",
+        "src_video_path": "./videos/ego_3.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                229.0,
+                255.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many screws did I undo to open this speaker?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_32/361.00_364.00.mp4",
+        "src_video_path": "./videos/ego_32.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                281,
+                360
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I pick up the bottle in the picture or the white brush?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_48/112.00_115.00.mp4",
+        "src_video_path": "./videos/ego_48.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                115.0,
+                128.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I place the wooden stick in the picture on the table or on the saw?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_63/10.00_13.00.mp4",
+        "src_video_path": "./videos/ego_63.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                13.0,
+                20.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many nails do I have in my hand: [\"1\", \"2\", \"3\", \"4\"]",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_28/0.00_2.00.mp4",
+        "src_video_path": "./videos/ego_28.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                2,
+                11
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I pick up the red drill next to the yellow wood board?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_65/17.00_20.00.mp4",
+        "src_video_path": "./videos/ego_65.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                20.0,
+                30.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this woman's nail color yellow or red?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_80/21.00_23.00.mp4",
+        "src_video_path": "./videos/ego_80.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                15.0,
+                21.0
+            ],
+            [
+                23.0,
+                30.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many bottles are on the brown cabinet?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_83/5.00_7.00.mp4",
+        "src_video_path": "./videos/ego_83.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                0.0,
+                5.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I put the phone I picked up into my pocket or on the black table?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_41/146.00_150.00.mp4",
+        "src_video_path": "./videos/ego_41.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                150.0,
+                165.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I throw the paper I had in my hand on the floor or into the trash can?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_63/76.00_80.00.mp4",
+        "src_video_path": "./videos/ego_63.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                80,
+                84
+            ],
+            [
+                81.123,
+                84.123
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color shoes am I wearing, yellow or black?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_28/1.00_4.00.mp4",
+        "src_video_path": "./videos/ego_28.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                5,
+                25
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I close the door after opening it?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_43/307.00_310.00.mp4",
+        "src_video_path": "./videos/ego_43.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                311.0,
+                320.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the person in the picture wearing glasses?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_58/66.00_69.00.mp4",
+        "src_video_path": "./videos/ego_58.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                75.0,
+                140.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I pick up the black wooden board or the yellow wooden board in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_64/86.00_88.00.mp4",
+        "src_video_path": "./videos/ego_64.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                95.0,
+                110.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many people are in this room besides me?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_80/32.00_37.00.mp4",
+        "src_video_path": "./videos/ego_80.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                41.0,
+                58.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "There is a figure walking towards me, what color clothes are they wearing, red or black?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_40/364.00_367.00.mp4",
+        "src_video_path": "./videos/ego_40.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                367.0,
+                375.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I put the slice of bread into the pan on the left or the plate on the right?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_82/8.00_11.00.mp4",
+        "src_video_path": "./videos/ego_82.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                11.0,
+                15.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I open the cabinet and take the glass bowl or the kettle?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_73/187.00_190.00.mp4",
+        "src_video_path": "./videos/ego_73.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                190,
+                205
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color of hat did the fat woman in the picture take?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_62/154.00_157.00.mp4",
+        "src_video_path": "./videos/ego_62.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                159.0,
+                163.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many pillows are there on the sofa in the living room?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_80/229.00_233.00.mp4",
+        "src_video_path": "./videos/ego_80.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                234.0,
+                245.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where have I put my mobile phone?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_41/7.00_9.00.mp4",
+        "src_video_path": "./videos/ego_41.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                1,
+                6
+            ],
+            [
+                9,
+                15
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is what I'm holding in my hand a shovel or a hammer in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_55/45.00_49.00.mp4",
+        "src_video_path": "./videos/ego_55.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                5.0,
+                40.0
+            ],
+            [
+                50.0,
+                55.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did  I move this ladder away or climb up this ladder?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_19/229.00_231.00.mp4",
+        "src_video_path": "./videos/ego_19.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                232,
+                250
+            ]
+        ]
+    },
+    {
+        "qry_text": "There is a half figure in the picture. What color is the person's clothes?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_75/74.00_77.00.mp4",
+        "src_video_path": "./videos/ego_75.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                60,
+                73
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color of chainsaw did I use to cut the wood in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_19/334.00_338.00.mp4",
+        "src_video_path": "./videos/ego_19.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                338,
+                360
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I put the nail in my hand?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_19/392.00_395.00.mp4",
+        "src_video_path": "./videos/ego_19.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                396,
+                410
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I take in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_58/145.00_148.00.mp4",
+        "src_video_path": "./videos/ego_58.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                158.0,
+                170.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What am I holding up with both hands?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_78/369.00_372.00.mp4",
+        "src_video_path": "./videos/ego_78.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                360.0,
+                365.0
+            ],
+            [
+                373.0,
+                380.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which hand did I use to pick up the yellow chainsaw?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_18/380.00_385.00.mp4",
+        "src_video_path": "./videos/ego_18.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                385.0,
+                390.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which hand did I use to pick up the wood?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_18/380.00_385.00.mp4",
+        "src_video_path": "./videos/ego_18.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                385.0,
+                390.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "I entered this studio. What did I take out?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_54/183.00_187.00.mp4",
+        "src_video_path": "./videos/ego_54.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                187.0,
+                195.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many pillows are there on the bed in this room?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_80/250.00_254.00.mp4",
+        "src_video_path": "./videos/ego_80.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                245.0,
+                250.0
+            ],
+            [
+                254.0,
+                260.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the bald man holding in his hand?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_57/2.00_8.00.mp4",
+        "src_video_path": "./videos/ego_57.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                10.0,
+                35.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What payment method did I use?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_77/398.00_401.00.mp4",
+        "src_video_path": "./videos/ego_77.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                408.0,
+                415.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What kind of store did I enter after pushing the door?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_37/457.00_460.00.mp4",
+        "src_video_path": "./videos/ego_37.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                460.0,
+                470.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the badge the man is wearing on his chest?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_60/360.00_362.00.mp4",
+        "src_video_path": "./videos/ego_60.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                350.0,
+                358.0
+            ],
+            [
+                364.0,
+                380.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is on the right side of the trash can ahead?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_40/319.00_325.00.mp4",
+        "src_video_path": "./videos/ego_40.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                325.0,
+                332.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many holes did I drill in this wooden board?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_27/77.00_81.00.mp4",
+        "src_video_path": "./videos/ego_27.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                86.0,
+                110.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I take out from this blue cabinet?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_26/0.00_2.00.mp4",
+        "src_video_path": "./videos/ego_26.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                2.0,
+                11.0
+            ],
+            [
+                3,
+                10
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I use the green electric drill for after taking it out?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_26/3.00_5.00.mp4",
+        "src_video_path": "./videos/ego_26.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                8,
+                20
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where was this green electric drill taken out from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_26/26.00_31.00.mp4",
+        "src_video_path": "./videos/ego_26.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                1,
+                10
+            ],
+            [
+                2.0,
+                11.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is directly opposite the sofa I'm sitting on?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_56/16.00_22.00.mp4",
+        "src_video_path": "./videos/ego_56.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                5.0,
+                16.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What kind of bag is the person traveling with me carrying?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_25/268.00_270.00.mp4",
+        "src_video_path": "./videos/ego_25.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                366,
+                375
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the person traveling with me wear a helmet?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_25/265.00_269.00.mp4",
+        "src_video_path": "./videos/ego_25.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                368,
+                375
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the other person traveling with me on my left or right while riding a bike in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_25/282.00_284.00.mp4",
+        "src_video_path": "./videos/ego_25.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                369,
+                382
+            ]
+        ]
+    },
+    {
+        "qry_text": "Should I turn left or right at the intersection ahead?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_25/5.00_9.00.mp4",
+        "src_video_path": "./videos/ego_25.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                11.0,
+                20.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I take out from the plastic box?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_24/0.00_1.00.mp4",
+        "src_video_path": "./videos/ego_24.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                2.0,
+                10.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many chairs are there in this supermarket?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_69/130.00_132.00.mp4",
+        "src_video_path": "./videos/ego_69.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                122,
+                130
+            ],
+            [
+                166.0,
+                190.0
+            ],
+            [
+                225.0,
+                235.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I pick up/take at this entrance?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_34/226.00_230.00.mp4",
+        "src_video_path": "./videos/ego_34.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                230.0,
+                235.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are there any other people around where I'm sitting?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_16/306.00_312.00.mp4",
+        "src_video_path": "./videos/ego_16.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                369,
+                384
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I take the chicken in my hand from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_51/195.00_199.00.mp4",
+        "src_video_path": "./videos/ego_51.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                180.0,
+                193.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is there anyone in front of me?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_16/345.00_348.00.mp4",
+        "src_video_path": "./videos/ego_16.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                379,
+                400
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is on the table in front of the place where I'm sitting?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_16/337.00_343.00.mp4",
+        "src_video_path": "./videos/ego_16.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                370,
+                380
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I put into the red bowl?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_35/344.00_349.00.mp4",
+        "src_video_path": "./videos/ego_35.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                349.0,
+                358.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did I take anything from the shelves in the picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_69/9.00_14.00.mp4",
+        "src_video_path": "./videos/ego_69.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                80,
+                95
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the cup on the bed in the room I entered by pushing the door?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_48/213.00_217.00.mp4",
+        "src_video_path": "./videos/ego_48.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                217.0,
+                225.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did I take after getting into the vehicle?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_63/149.00_154.00.mp4",
+        "src_video_path": "./videos/ego_63.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                171.0,
+                202.0
+            ],
+            [
+                221,
+                225
+            ]
+        ]
+    },
+    {
+        "qry_text": "After I pushed open the door in front, did I turn left or right?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_43/307.00_310.00.mp4",
+        "src_video_path": "./videos/ego_43.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                311.0,
+                320.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "I open the cabinet door on my left. What's inside?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_63/330.00_333.00.mp4",
+        "src_video_path": "./videos/ego_63.mp4",
+        "task": "Spatial Relation",
+        "answering_time_interval": [
+            [
+                333,
+                345
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many nails did I use?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_0/274.00_280.00.mp4",
+        "src_video_path": "./videos/ego_0.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                288.0,
+                298.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color is the bed sheet in the room ahead?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_22/179.00_185.00.mp4",
+        "src_video_path": "./videos/ego_22.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                185.0,
+                195.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are there only two books on the black table?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_62/63.00_66.00.mp4",
+        "src_video_path": "./videos/ego_62.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                10.0,
+                62.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many dogs do I have?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_58/15.00_18.00.mp4",
+        "src_video_path": "./videos/ego_58.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                0.0,
+                13.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Where did I get the stick in my hand from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_38/363.00_369.00.mp4",
+        "src_video_path": "./videos/ego_38.mp4",
+        "task": "Object Location",
+        "answering_time_interval": [
+            [
+                358.0,
+                363.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the woman in the photo take out from the cabinet?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_13/373.00_375.00.mp4",
+        "src_video_path": "./videos/ego_13.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                377.0,
+                392.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What did the person on the right in the picture take from the table?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_13/195.00_199.00.mp4",
+        "src_video_path": "./videos/ego_13.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                199.0,
+                205.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What am I holding in my left hand in this picture?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/ego_1/0.00_2.00.mp4",
+        "src_video_path": "./videos/ego_1.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                2.0,
+                8.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did they appear in GALA Performance Vancouver 2010?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/1070.00_1073.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                891,
+                898
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this man ever carried his female companion on his shoulder and spun her around?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/2332.00_2334.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                3689,
+                3695
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this man the kick-off for the football match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/4445.00_4449.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                77,
+                79
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this person responsible for the kick-off of the football match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1308.00_1311.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                77,
+                79
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this person the one initiating the football match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/2067.00_2073.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                77,
+                79
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this football player beginning the match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/2742.00_2748.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                77,
+                79
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this man the first player wearing a white football jersey to serve?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/209.00_215.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                96,
+                146
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this player the first to serve while wearing a white football jersey?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1692.00_1697.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                96,
+                146
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this the first player in a white football jersey to start serving?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/2051.00_2056.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                96,
+                146
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this man the first player dressed in a white football jersey to begin serving?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/2715.00_2719.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                96,
+                146
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the number of the player wearing a purple football jersey that this person knocked down for the first time?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/218.00_221.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                286,
+                292
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this football player ever been pushed down?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/27.00_29.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                286,
+                292
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this man trip over others while grabbing the ball?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1645.00_1651.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                676,
+                682
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this player tripped over the 7th player wearing a purple jersey?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1692.00_1695.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                676,
+                682
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the white jersey number of the person who illegally pulled the back of this man's clothes?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1530.00_1536.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                1521,
+                1527
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has the 20th player wearing white clothes ever had a face-to-face conversation with this man??",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1732.00_1736.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1528,
+                1533
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this football player ever crouched down to tie his shoelaces?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1658.00_1660.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1748.0,
+                1753.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this man ever been pulled illegally by player number 24 wearing a white jersey",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/278.00_284.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1911.0,
+                1917.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this athlete ever intentionally pushed down an opponent?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/111.00_116.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2038.0,
+                2044.0
+            ],
+            [
+                2058,
+                2064
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this person ever been pushed from their chest to the ground?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/2067.00_2073.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2038.0,
+                2044.0
+            ],
+            [
+                2058,
+                2064
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this football player ever knocked someone down while grabbing the ball?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/3515.00_3517.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                3511,
+                3513
+            ],
+            [
+                3522,
+                3531
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this man's shot been successful?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/4623.00_4628.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                4604,
+                4607
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this man fail to defend the goal for the first time due to a direct shot?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/1364.00_1367.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                5044,
+                5047
+            ],
+            [
+                5090,
+                5109
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was the first goal achieved by this man?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/5272.00_5275.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                5961.0,
+                5963.0
+            ],
+            [
+                5967.0,
+                5969.0
+            ],
+            [
+                5979,
+                5981
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this player's successful goal a header?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/5988.00_5992.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                5961.0,
+                5963.0
+            ],
+            [
+                5967.0,
+                5969.0
+            ],
+            [
+                5979,
+                5981
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many successful goals have the players of this football team accumulated?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rSE2YPcv89U/3250.00_3253.00.mp4",
+        "src_video_path": "./videos/rSE2YPcv89U.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                5044,
+                5047
+            ],
+            [
+                5090,
+                5109
+            ],
+            [
+                5961.0,
+                5963.0
+            ],
+            [
+                5967.0,
+                5969.0
+            ],
+            [
+                5971.0,
+                5974.0
+            ],
+            [
+                5979,
+                5981
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which country does this man and this woman represent in the competition?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/426.00_431.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                208.0,
+                220.0
+            ],
+            [
+                489.0,
+                509.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the technical score for this combination?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/831.00_836.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                877.0,
+                887.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did they make their first appearance wearing this outfit in LONG PROGRAMME - TEAM COMPETITION OCHI 2014?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/1319.00_1325.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1129.0,
+                1132.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the component score of them?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/1394.00_1396.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                1419.0,
+                1432.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this woman step on her male partner's thigh to stand higher during the competition?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/1695.00_1699.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1677.0,
+                1683.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the final score of this team?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/1695.00_1699.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                1738.0,
+                1757.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the score for this group's free dance?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/2383.00_2386.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                2458.0,
+                2466.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Have they ever been lying on the ground at the same time?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/2676.00_2682.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2479.0,
+                2496.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are these the clothes they wore when they participated in the SHORT PROGRAMME - TEAM COMPETITION PYEONGCHANG 2019?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/2917.00_2920.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2713.0,
+                2717.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the final deductions of them?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/2954.00_2956.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                2999.0,
+                3007.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the first technical score they received?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/3285.00_3290.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                3048.0,
+                3078.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the participating teams in this country feel disappointed and discouraged after their first performance?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/2LH3JCGkEBU/3093.00_3096.00.mp4",
+        "src_video_path": "./videos/2LH3JCGkEBU.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                3379.0,
+                3404.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are these people here to attend WOMEN'S FLOOR EXERCISE FINAL?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/71.00_75.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                20.0,
+                39.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color flag did the woman behind her raise when she completed her first flip motion?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/194.00_196.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                191.0,
+                194.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the difficulty score of this athlete?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/281.00_284.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                367.0,
+                375.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the athlete ID of this woman?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/467.00_472.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                378.0,
+                386.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has she ever knelt on the ground because she didn't stand firmly when landing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/603.00_609.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                478.0,
+                480.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many points did this gymnast score in execution?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/749.00_751.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                851.0,
+                860.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this woman's kneeling on both knees during the floor exercise a movement error?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/1080.00_1082.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                944.0,
+                949.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did she ever lie on the ground during the performance",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/1275.00_1278.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1140.0,
+                1142.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the real-time ranking of this athlete after the display ends?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/1723.00_1727.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                1790.0,
+                1800.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the penalty score she received?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/1829.00_1833.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                2057.0,
+                2065.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is she the champion of this competition?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/683.00_689.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2068.0,
+                2072.0
+            ],
+            [
+                2232.0,
+                2264.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this athlete win the highest score?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/hjoDzK0siaM/558.00_562.00.mp4",
+        "src_video_path": "./videos/hjoDzK0siaM.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                2068.0,
+                2072.0
+            ],
+            [
+                2232.0,
+                2264.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this man the winner of MEN'S 100M ROUND 1 HEAT 1",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/189.00_193.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                264.0,
+                269.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this man the fastest runner in of MEN'S 100M ROUND 1 HEAT 2",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/372.00_375.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                469.0,
+                472.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Does this athlete take longer to complete the full distance in MEN'S 100M ROUND 1 HEAT 2 than the fastest person in MEN'S 100M ROUND 1 HEAT 1?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/400.00_403.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                264.0,
+                269.0
+            ],
+            [
+                469.0,
+                472.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this woman throw the javelin more than 36.7 meters in the first three times of her competition?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/623.00_625.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                646.0,
+                650.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this place INDOOR WARM UP TRACK?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/734.00_738.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                689.0,
+                690.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are they queuing up to leave the sports competition?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/789.00_792.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                793.0,
+                795.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is he the person who took the shortest time in MEN'S 100M ROUND 1 HEAT 3?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/839.00_841.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                949.0,
+                952.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this man reach the finish line first in MEN'S 100M ROUND 1 HEAT 3?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Z86xysw5Ncc/1002.00_1006.00.mp4",
+        "src_video_path": "./videos/Z86xysw5Ncc.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                949.0,
+                952.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this woman land smoothly during the final jump?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/386.00_388.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                313.0,
+                315.0
+            ],
+            [
+                383.0,
+                386.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this athlete stand firmly without any defects on the final landing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/608.00_611.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                508.0,
+                510.0
+            ],
+            [
+                568.0,
+                572.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many points did her performance ultimately receive?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/654.00_658.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                795,
+                803
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this girl make a perfect landing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/829.00_833.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                833.0,
+                835.0
+            ],
+            [
+                944.0,
+                950.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this contestant not stand firmly on the ground, resulting in taking a step forward??",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/1129.00_1134.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1031.0,
+                1032.0
+            ],
+            [
+                1119.0,
+                1127.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many points did she receive in execution?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/1182.00_1187.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                1301.0,
+                1308.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the difficulty score of this person?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/1353.00_1355.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                1478.0,
+                1486.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this athlete take a step backwards when landing?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/1518.00_1521.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                1576.0,
+                1578.0
+            ],
+            [
+                1615.0,
+                1618.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this woman won the championship in WOMEN'S UNEVEN BARS FINAL?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/rp4NKWb7dXk/1231.00_1236.00.mp4",
+        "src_video_path": "./videos/rp4NKWb7dXk.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1713.0,
+                1718.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the team further away from the camera in the picture win the first 15 points?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/JlrzSvCsIjE/9.00_11.00.mp4",
+        "src_video_path": "./videos/JlrzSvCsIjE.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                48.0,
+                60.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did the combination wearing red and pink clothes in the image win 30 points first?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/JlrzSvCsIjE/7.00_12.00.mp4",
+        "src_video_path": "./videos/JlrzSvCsIjE.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                91.0,
+                119.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many badminton matches did this man lose before the start of this game?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/199.00_204.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                345,
+                354
+            ]
+        ]
+    },
+    {
+        "qry_text": "How many badminton matches did this athlete win before the start of this game?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/248.00_252.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                369.0,
+                379.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the result of this person flipping a coin before the competition her left-hand side winning or her right-hand side winning?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/397.00_403.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                301.0,
+                307.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this badminton player win the first point in the first round?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/356.00_359.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                522,
+                525
+            ],
+            [
+                546,
+                554
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this man win the second point in the first round?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/379.00_383.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                548,
+                555
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this contestant win a higher score than his opponent in the men's singles semifinals of badminton?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/1986.00_1989.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1973,
+                1979
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did he get the first 21 points in the badminton match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/1860.00_1865.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1973,
+                1979
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the difference in points between this person and his opponent in the second round of badminton match less than 10 points?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/3186.00_3190.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                3192.0,
+                3200.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did he ultimately win the badminton match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Hf-n1yfd8II/5558.00_5564.00.mp4",
+        "src_video_path": "./videos/Hf-n1yfd8II.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                5513,
+                5517
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this volleyball team win the first point at the beginning?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/KLIa2UaE2KE/156.00_162.00.mp4",
+        "src_video_path": "./videos/KLIa2UaE2KE.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                182.0,
+                212.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this team throw the first ball?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/KLIa2UaE2KE/111.00_117.00.mp4",
+        "src_video_path": "./videos/KLIa2UaE2KE.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                175.0,
+                177.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Has this man ever fallen to the ground while catching a ball?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/KLIa2UaE2KE/635.00_638.00.mp4",
+        "src_video_path": "./videos/KLIa2UaE2KE.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                892.0,
+                896.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did these athletes score 3 points higher than their opponents in the first volleyball match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/KLIa2UaE2KE/1872.00_1875.00.mp4",
+        "src_video_path": "./videos/KLIa2UaE2KE.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                1883.0,
+                1892.0
+            ],
+            [
+                4069.0,
+                4079.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Do they still maintain a lead over their opponents after the second volleyball match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/KLIa2UaE2KE/89.00_93.00.mp4",
+        "src_video_path": "./videos/KLIa2UaE2KE.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                4069.0,
+                4079.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the difference in world rankings between these two contestants?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/VTCDQYYKA9o/397.00_402.00.mp4",
+        "src_video_path": "./videos/VTCDQYYKA9o.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                2.0,
+                12.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Are they attending the TABLE TENNISMEN'S SINGLES SILVER MEDAL MATCH",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/VTCDQYYKA9o/589.00_593.00.mp4",
+        "src_video_path": "./videos/VTCDQYYKA9o.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                2.0,
+                12.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "After the referee flips a coin, does the person on the left or right side win?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/VTCDQYYKA9o/112.00_114.00.mp4",
+        "src_video_path": "./videos/VTCDQYYKA9o.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                107.0,
+                112.0
+            ],
+            [
+                108,
+                113
+            ]
+        ]
+    },
+    {
+        "qry_text": "Which country does the person standing in the middle come from?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/VTCDQYYKA9o/107.00_112.00.mp4",
+        "src_video_path": "./videos/VTCDQYYKA9o.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                310.0,
+                315.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the color of the drink he drank after the first round of table tennis game transparent?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/VTCDQYYKA9o/554.00_559.00.mp4",
+        "src_video_path": "./videos/VTCDQYYKA9o.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                827.0,
+                849.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the ranking of this man in the world?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/427.00_431.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                39.0,
+                42.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the world ranking of this athlete?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/419.00_424.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                176.0,
+                181.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did he start playing tennis when he was 2 years old?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/62.00_66.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                454.0,
+                467.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Isn't the man in the picture follow a plant based diet?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/190.00_193.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                487.0,
+                505.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this person use a purple bottle?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/589.00_594.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                616,
+                622
+            ],
+            [
+                781,
+                786
+            ],
+            [
+                1306.0,
+                1310.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Did this athlete change his racket during the tennis match?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/1647.00_1653.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                2519.0,
+                2526.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What color was the hair of the little boy brought into the tennis court by this man before the game?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/239.00_243.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                318.0,
+                360.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "Was his grandfather once a football champion?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/Xjf5N9S3jAA/1077.00_1082.00.mp4",
+        "src_video_path": "./videos/Xjf5N9S3jAA.mp4",
+        "task": "Causal Reasoning",
+        "answering_time_interval": [
+            [
+                454.0,
+                467.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the age difference between these two people",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/cXDT44zT8JY/375.00_380.00.mp4",
+        "src_video_path": "./videos/cXDT44zT8JY.mp4",
+        "task": "Attribute Recognition",
+        "answering_time_interval": [
+            [
+                197,
+                210
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is this man the Ring Announcer for this competition?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/cXDT44zT8JY/278.00_281.00.mp4",
+        "src_video_path": "./videos/cXDT44zT8JY.mp4",
+        "task": "Action Recognition",
+        "answering_time_interval": [
+            [
+                221,
+                225
+            ]
+        ]
+    },
+    {
+        "qry_text": "Is the man in black a referee?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/cXDT44zT8JY/2228.00_2231.00.mp4",
+        "src_video_path": "./videos/cXDT44zT8JY.mp4",
+        "task": "Object Recognition",
+        "answering_time_interval": [
+            [
+                260.0,
+                267.0
+            ]
+        ]
+    },
+    {
+        "qry_text": "What is the sum of the weights of these two contestants in pounds?",
+        "qry_img_path": "",
+        "qry_video_path": "./query_videos/cXDT44zT8JY/370.00_375.00.mp4",
+        "src_video_path": "./videos/cXDT44zT8JY.mp4",
+        "task": "OCR",
+        "answering_time_interval": [
+            [
+                203,
+                209
+            ]
+        ]
+    }
+]
