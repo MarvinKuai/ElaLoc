@@ -1,0 +1,9 @@
+momentseeker:
+  dataset_name: momentseeker
+  dataset_parser_name: momentseeker_actual
+  eval_type: local
+  metrics: ["recall", "map"]
+  num_video_frames: 16
+  video_root: "./MomentSeeker/test_grounding/videos"
+  clip_root: "./MomentSeeker/test_grounding/videos"
+  data_path: "./MomentSeeker/test_grounding/t2v.json"

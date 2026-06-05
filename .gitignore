@@ -1,0 +1,55 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights (too large for GitHub)
+models/
+
+# Datasets (videos are too large for GitHub)
+MomentSeeker/
+LongVALE/
+
+# Vendored libraries (installed via pip, not needed in repo)
+lib/
+
+# Output results
+output/
+results/
+
+# Logs
+*.log
+
+# Data
+/data/evaluation/mmeb_v2/*
+!/data/evaluation/mmeb_v2/download_data.sh
+
+# Temp files
+tmp*
+*.tmp
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Trae rules
+.trae/
