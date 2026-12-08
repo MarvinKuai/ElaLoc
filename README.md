@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🔍 ElaPrompt
+# 🔍 ElaLoc
 
-**Elastic Temporal Prompting for Long Video Moment Retrieval**
+**From Rigid Temporal Quantization to Elastic Localization: Training-Free Moment Retrieval in Long Videos**
 
-A two-stage pipeline for long video moment retrieval evaluation on MomentSeeker and LongVALE benchmarks
+A training-free coarse-to-fine pipeline for long video moment retrieval evaluation on MomentSeeker and LongVALE benchmarks
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C.svg)](https://pytorch.org/)
@@ -15,7 +15,7 @@ A two-stage pipeline for long video moment retrieval evaluation on MomentSeeker 
 ## 📁 Project Structure
 
 ```
-ElaPrompt/
+ElaLoc/
 ├── src/                                    
 │   └── models/qwen3_vl_embedding.py        # Qwen3-VL-Embedding model wrapper
 ├── evaluate_momentseeker/                  # MomentSeeker evaluation scripts
@@ -64,7 +64,7 @@ git clone https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B models/Qwen3-VL-Embe
 Place the datasets in the project root directory:
 
 ```
-ElaPrompt/
+ElaLoc/
 ├── MomentSeeker/test_grounding/        # MomentSeeker dataset
 │   ├── videos/                         # Video files
 │   └── *.json                          # Annotation files
